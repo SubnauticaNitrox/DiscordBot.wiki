@@ -10,3 +10,4 @@
 ![image](https://github.com/user-attachments/assets/d790fb0a-9a25-4153-ba6c-437befd97b80)
 ![image](https://github.com/user-attachments/assets/7e796ed2-08cf-4ff5-8bc4-b19357894ce0)
 3. Add the bot to the server via the [invite link](https://discord.com/api/oauth2/authorize?client_id=405122994348752896&permissions=17179943952&scope=bot). The bot can now DM you in Discord :)
+4. Optional: Move the server all the way down the list and/or chuck it in a Discord server folder.
