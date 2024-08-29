@@ -1,4 +1,4 @@
-## Method 1: Allow DMs from at least one server with the bot in it
+## Method 1: Allow DMs from at least one server which has the bot
 1. Right-click a server with the bot, enable DMs from it.  
 ![image](https://github.com/user-attachments/assets/d790fb0a-9a25-4153-ba6c-437befd97b80)
 ![image](https://github.com/user-attachments/assets/7e796ed2-08cf-4ff5-8bc4-b19357894ce0)
